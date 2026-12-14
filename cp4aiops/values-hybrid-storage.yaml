@@ -5,7 +5,7 @@ gitops:
 
 catalog:
   name: ibm-aiops-catalog
-  image: icr.io/cpopen/ibm-aiops-catalog@sha256:ffc15fae9549d8daaca9c8afac83c8ef483b3b74e1fd7264c63de86cea228dcf
+  image: icr.io/cpopen/ibm-aiops-catalog@sha256:7e9fc84eb6daf6a497e814ad891eb72da4330a661328043da7f516929d680d1d
 
 subscription:
   name: ibm-aiops-orchestrator
